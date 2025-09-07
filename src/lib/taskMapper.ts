@@ -1,0 +1,38 @@
+export function mapFrontendToApiTask(frontend: any): any {
+  return {
+    devName: frontend.devName,
+    employeeId: frontend.employeeId,
+    projectId: frontend.projectName,
+    pmId: frontend.managerId,
+    status: frontend.status || "DRAFT",
+    reviewerName: frontend.reviewerName,
+    userStoryId: frontend.userStoryId,
+    jiraId: frontend.jiraId,
+    sdlcPhase: frontend.sdlcPhase,
+    useCase: frontend.useCase,
+    useCaseDetails: frontend.useCaseDetails,
+    userStoryDetails: frontend.userStoryDetails,
+    toolUsed: frontend.toolUsed,
+    inputsGiven: frontend.inputsGiven,
+    numRePrompts: frontend.rePrompts,
+    comparisonWithOther: frontend.comparison,
+    licenseType: frontend.license,
+    estimatedTimeHrs: frontend.estimatedTime,
+    timeUsingToolHrs: frontend.aiToolTime,
+    timeReviewingHrs: frontend.reviewTime,
+    timeReworkHrs: frontend.reworkTime,
+    reportingHrs: frontend.reportingEffort,
+    actualCoveragePercent: frontend.actualCoverage,
+    reasonNotMeetingCoverage: frontend.coverageReason,
+    actualAccuracyPercent: frontend.actualAccuracy,
+    reasonNotMeetingAccuracy: frontend.accuracyReason,
+    utilizationOfSavedCapacity: frontend.savedCapacityUtilization,
+    reasonNotMeetingEffortSaved: frontend.effortSavedReason,
+    numOfResources: frontend.numResources,
+    resourceNames: frontend.resourceNames,
+    updates: frontend.updates,
+    stepsToAchieve100: frontend.achievementDetails,
+    // Add other mappings as needed
+  };
+}
+
